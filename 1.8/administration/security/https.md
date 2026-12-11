@@ -174,11 +174,11 @@ You can generate SRI checksums (hashes) on <a href="https://www.srihash.org/">sr
 # Verifying & monitoring
 
 - Most modern browsers will display detailed warnings in the Console when mixed content is detected.
-- Your websites can be checked using external tools:
-  - <a href="https://www.hardenize.com/">hardenize.com</a>
-  - <a href="https://observatory.mozilla.org/">observatory.mozilla.org</a>
-  - <a href="https://securityheaders.com/">securityheaders.io</a>
-  - <a href="https://www.ssllabs.com/ssltest/">ssllabs.com/ssltest/</a>
+- After changing your HTTPS settings, test the hostname visitors use to reach your forum. If a CDN or reverse proxy handles HTTPS, these checks show the configuration it presents to visitors.
+  - Review the domain's DNS and TLS configuration with [Hardenize](https://www.hardenize.com/).
+  - Check the HTTP response headers with [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) or [Security Headers](https://securityheaders.com/).
+  - Check the certificate chain and supported TLS versions with [Qualys SSL Labs](https://www.ssllabs.com/ssltest/).
+  - After disabling a weak cipher suite, use the [Ironfang TLS Cipher Checker](https://ironfang.com/tools/tls-cipher-checker) to check whether the server still accepts it.
 
 - <a href="https://developer.mozilla.org/en-US/docs/Web/Security/CSP/Using_CSP_violation_reports">CSP violation reports</a> can be used with <a href="https://report-uri.com/">report-uri.io</a> to log all events breaking the rules set by the Content Security Policy header, such as attempts to load insecure content.
 
