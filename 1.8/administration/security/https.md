@@ -175,6 +175,7 @@ You can generate SRI checksums (hashes) on <a href="https://www.srihash.org/">sr
 
 - Most modern browsers will display detailed warnings in the Console when mixed content is detected.
 - Your websites can be checked using external tools:
+  - <a href="https://dns.tools/headers">dns.tools/headers</a>
   - <a href="https://www.hardenize.com/">hardenize.com</a>
   - <a href="https://observatory.mozilla.org/">observatory.mozilla.org</a>
   - <a href="https://securityheaders.com/">securityheaders.io</a>
